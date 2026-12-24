@@ -136,5 +136,5 @@ Fable 的分数和成本都跟 effort 档绑定。官方数据里，同一个模
 - 官方发布说明：https://www.anthropic.com/claude-fable-and-mythos-5-2
 - 文档站：https://docs.token173.net
 - Claude 全系接入：[claude-api](https://github.com/Token173/claude-api)
-- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-5.6)
+- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-opus-5-6)
 - 多模型聚合：[2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
