@@ -40,7 +40,7 @@ Fable 5.2 是 Anthropic 2026 年 11 月 9 日发布的两个前沿模型之一�
 
 | 你的情况 | 选哪个 |
 |---|---|
-| 日常写代码、改 bug、写文档 | `claude-opus-5-5`，别浪费钱 |
+| 日常写代码、改 bug、写文档 | `claude-opus-5-6` 或 `claude-sonnet-5-6`，别浪费钱 |
 | 要迁移一个跑了五年的大型服务（比如 Python 到 Rust） | `claude-fable-5-2` |
 | 需求本身就是模糊的，要靠模型自己想清楚再动手 | `claude-fable-5-2` |
 | 要跑十几个小时没人盯着的大任务 | `claude-fable-5-2` + 高 effort 档 |
@@ -136,4 +136,5 @@ Fable 的分数和成本都跟 effort 档绑定。官方数据里，同一个模
 - 官方发布说明：https://www.anthropic.com/claude-fable-and-mythos-5-2
 - 文档站：https://docs.token173.net
 - Claude 全系接入：[claude-api](https://github.com/Token173/claude-api)
+- Claude 5.6 专题：[claude-5.6](https://github.com/Token173/claude-5.6)
 - 多模型聚合：[2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API](https://github.com/Token173/2026-Token173-Claude-ChatGPT-Grok-Gemini-AI-API)
